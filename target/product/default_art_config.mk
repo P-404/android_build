@@ -291,4 +291,3 @@ else
 PRODUCT_SYSTEM_PROPERTIES += \
     dalvik.vm.dex2oat-Xmx=256m
 endif
-PRODUCT_ENABLE_UFFD_GC := default
